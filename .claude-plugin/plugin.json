@@ -1,0 +1,21 @@
+{
+  "name": "karpathy-autoresearch",
+  "version": "0.1.0",
+  "description": "Closed-loop empirical experiment runner for Claude Code. Edits one file, runs it, keeps changes that improve a scalar metric. Faithful port of Andrej Karpathy's autoresearch pattern (github.com/karpathy/autoresearch).",
+  "author": {
+    "name": "tbelbek",
+    "url": "https://github.com/tbelbek"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/tbelbek/karpathy-autoresearch",
+  "repository": "https://github.com/tbelbek/karpathy-autoresearch",
+  "keywords": [
+    "karpathy",
+    "autoresearch",
+    "experiment-loop",
+    "hill-climb",
+    "ml-research",
+    "autonomous-agent",
+    "claude-code"
+  ]
+}

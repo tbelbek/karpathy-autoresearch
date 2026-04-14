@@ -1,0 +1,37 @@
+{
+  "name": "karpathy-autoresearch-marketplace",
+  "owner": {
+    "name": "tbelbek",
+    "url": "https://github.com/tbelbek"
+  },
+  "metadata": {
+    "description": "karpathy-autoresearch: closed-loop experiment runner for Claude Code",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "karpathy-autoresearch",
+      "source": {
+        "source": "github",
+        "repo": "tbelbek/karpathy-autoresearch",
+        "ref": "main"
+      },
+      "description": "Closed-loop empirical experiment runner. Edits one file, runs it, keeps changes that improve a scalar metric. Git-as-memory, results.tsv audit trail. Faithful port of Karpathy's autoresearch pattern.",
+      "version": "0.1.0",
+      "author": {
+        "name": "tbelbek",
+        "url": "https://github.com/tbelbek"
+      },
+      "homepage": "https://github.com/tbelbek/karpathy-autoresearch",
+      "repository": "https://github.com/tbelbek/karpathy-autoresearch",
+      "license": "MIT",
+      "keywords": [
+        "karpathy",
+        "autoresearch",
+        "experiment-loop",
+        "hill-climb",
+        "ml-research"
+      ]
+    }
+  ]
+}
